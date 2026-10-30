@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+/vendor/
+/storage/sessions/
+/storage/cache/
+/storage/logs/
+/public/uploads/
+/database.sql
+/scripts.zip
