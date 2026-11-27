@@ -117,7 +117,7 @@ $formatTime = static function ($time): string {
                         </div>
                     </div>
                     <?php if ($images): ?>
-                        <div id="studioGalleryCarousel" class="carousel slide carousel-fade studio-gallery-carousel" data-bs-ride="carousel" data-bs-interval="3500" data-bs-pause="false">
+                        <div id="studioGalleryCarousel" class="carousel slide carousel-fade studio-gallery-carousel">
                             <div class="carousel-indicators">
                                 <?php foreach (array_values($images) as $index => $image): ?>
                                     <button type="button" data-bs-target="#studioGalleryCarousel" data-bs-slide-to="<?= $index ?>" class="<?= $index === 0 ? 'active' : '' ?>" <?= $index === 0 ? 'aria-current="true"' : '' ?> aria-label="Show studio photo <?= $index + 1 ?>"></button>

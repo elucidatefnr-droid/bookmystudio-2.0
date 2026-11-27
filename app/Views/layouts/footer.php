@@ -44,6 +44,8 @@
         </div>
     </footer>
 
+    <button class="bms-pwa-install" type="button" data-pwa-install hidden>Install BookMyStudio</button>
+    <aside class="bms-pwa-ios-help" data-pwa-ios-help hidden tabindex="-1" role="dialog" aria-labelledby="bmsPwaIosTitle"><h2 id="bmsPwaIosTitle">Add BookMyStudio to your Home Screen</h2><p>In Safari, tap <strong>Share</strong>, then choose <strong>Add to Home Screen</strong>.</p><button type="button" data-pwa-dismiss>Got it</button></aside>
     <aside class="cookie-consent" id="cookieConsent" hidden aria-labelledby="cookieConsentTitle" aria-describedby="cookieConsentDescription" data-visit-endpoint="<?= htmlspecialchars(APP_URL . '/analytics/visit', ENT_QUOTES, 'UTF-8') ?>" data-cookie-path="<?= htmlspecialchars('/' . trim((string)(parse_url(APP_URL, PHP_URL_PATH) ?: ''), '/'), ENT_QUOTES, 'UTF-8') ?>">
         <div class="cookie-consent-icon" aria-hidden="true"><i class="bi bi-cookie"></i></div>
         <div class="cookie-consent-copy">
@@ -70,5 +72,7 @@
     <script src="<?= APP_URL ?>/js/calendar.js"></script>
     <script src="<?= APP_URL ?>/js/booking.js?v=20261028-toasts-1"></script>
     <script src="<?= APP_URL ?>/js/cookie-consent.js?v=20261024-consented-visit-counts"></script>
+    <script>window.BMS_BASE_URL = <?= json_encode(rtrim(APP_URL, '/'), JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;</script>
+    <script src="<?= APP_URL ?>/js/pwa.js?v=1" defer></script>
 </body>
 </html>

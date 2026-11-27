@@ -2,11 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#111111">
+    <link rel="manifest" href="<?= APP_URL ?>/manifest.webmanifest">
+    <link rel="stylesheet" href="<?= APP_URL ?>/css/pwa.css?v=1">
     <script>(()=>{try{const m=localStorage.getItem('bms-theme-mode')||'system';const d=m==='dark'||(m==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;document.documentElement.setAttribute('data-bs-theme',d?'dark':'light');document.documentElement.style.colorScheme=d?'dark':'light'}catch(e){}})();</script>
     <meta name="csrf-token" content="<?= htmlspecialchars($csrfToken, ENT_QUOTES, 'UTF-8') ?>">
     <link rel="icon" type="image/png" href="<?= APP_URL ?>/images/favicon.png?v=2">
-    <link rel="apple-touch-icon" href="<?= APP_URL ?>/images/favicon.png?v=2">
+    <link rel="apple-touch-icon" href="<?= APP_URL ?>/images/icon-192.png">
     <title><?= htmlspecialchars($pageTitle ?? 'Studio Owner Dashboard') ?> — BookMyStudio</title>
     <meta name="description" content="BookMyStudio Studio Owner Dashboard - Manage your studios, bookings, and revenue.">
     <link rel="preconnect" href="https://fonts.googleapis.com">

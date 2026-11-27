@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Protect .env
+    RewriteRule (^|/)\.env(\.|$) - [F,L]
+
+    # Send all requests to public directory
+    RewriteRule ^$ public/ [L]
+    # Stop the root rewrite from prepending /public/ repeatedly after the
+    # internal redirect. The public directory has its own front-controller rule.
+    RewriteCond %{REQUEST_URI} !^/public/ [NC]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+<FilesMatch "^\.env">
+    Require all denied
+</FilesMatch>

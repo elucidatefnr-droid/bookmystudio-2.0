@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#111111">
+    <link rel="manifest" href="<?= APP_URL ?>/manifest.webmanifest">
     <script>
       (()=>{try{const m=localStorage.getItem('bms-theme-mode')||'system';const d=m==='dark'||(m==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;document.documentElement.setAttribute('data-bs-theme',d?'dark':'light');document.documentElement.style.colorScheme=d?'dark':'light'}catch(e){}})();
     </script>
@@ -24,7 +26,9 @@
     <link rel="alternate" type="application/rss+xml" title="BookMyStudio Blog" href="<?= APP_URL ?>/blogs/feed.xml">
     <?php if (!empty($schemaData)): ?><script type="application/ld+json"><?= json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_AMP | JSON_HEX_QUOT) ?></script><?php endif; ?>
     <link rel="icon" type="image/png" href="<?= APP_URL ?>/images/favicon.png?v=2">
-    <link rel="apple-touch-icon" href="<?= APP_URL ?>/images/favicon.png?v=2">
+    <link rel="apple-touch-icon" href="<?= APP_URL ?>/images/icon-192.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="<?= APP_URL ?>/images/icon-192.png">
+    <link rel="stylesheet" href="<?= APP_URL ?>/css/pwa.css?v=1">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,10 +40,9 @@
     <!-- Custom Theme CSS -->
     <link rel="stylesheet" href="<?= APP_URL ?>/css/style.css?v=20261027-owner-cta-polish-1">
     <link rel="stylesheet" href="<?= APP_URL ?>/css/mobile.css?v=20261024-home-trust-compact-1">
-    <link rel="stylesheet" href="<?= APP_URL ?>/css/brand-theme.css?v=20261028-mobile-studio-card-polish-1">
+    <link rel="stylesheet" href="<?= APP_URL ?>/css/brand-theme.css?v=20261124-static-home-categories-1">
     <link rel="stylesheet" href="<?= APP_URL ?>/css/auth-pages.css?v=20261029-split-auth-6">
     <script src="<?= APP_URL ?>/js/mobile.js?v=20261028-toasts-1" defer></script>
-    <script src="<?= APP_URL ?>/js/home-category-carousel.js?v=20261013-tablet-swipe-2" defer></script>
     <script src="<?= APP_URL ?>/js/nearby-studios.js?v=20261022-nearby-map-direct-1" defer></script>
     <script src="<?= APP_URL ?>/js/studio-address-geocode.js?v=20261021-map-pins" defer></script>
     <!-- Facebook Pixel Code -->
